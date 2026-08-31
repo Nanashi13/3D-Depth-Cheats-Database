@@ -1,2 +1,244 @@
 # 3D-Depth-Cheats-Database
 CTRPF/Gateways that enhance the depth of the 3D effect on the Nintendo 3DS Console.
+- 3D Classics: Kirbys Adventure - 0004000000054600
+- 3D Classics: Kid Icarus - 0004000000054200
+- Ace Combat: Assault Horizon Legacy + - 000400000015C000
+- Adventure Time: Explore the Dungeon Because I DONT KNOW! -  00040000000ECD00
+- Adventure Time: Finn & Jake Investigations - 000400000015F000
+- AeternoBlade - 0004000000084D00
+- Alien Chaos 3D - 000400000004CF00
+- Alliance Alive - 00040000001CCD00
+- Animal Crossing: New Leaf - Welcome Amiibo - 0004000000086300
+- Art of Balance TOUCH! - 000400000008FF00
+- Attack of the Friday Monsters! A Tokyo Tale - 00040000000E7600
+- Attack on Titan: Humanity in Chains - 0004000000131E00
+- Azure Striker Gunvolt: Striker Pack - 00040000001A5600
+- Batman Arkham Origins: Blackgate - 00040000000D6B00
+- Ben 10: Omniverse 2 - 00040000000F2D00
+- Blast 'Em Bunnies - 0004000000107700 
+- Bravely Default - 00040000000FC500
+- Bravely Second - 000400000017BA00
+- Captain America: Super Soldier - 0004000000043A00
+- Cartoon Network: Punch Time Explosion - 0004000000043900
+- Castlevania Lords of Shadow: Mirror of Fate - 0004000000096600
+- Cave Story 3D - 00040000004A1000
+- Chain Blaster - 00040000000DCC00
+- Chibi-Robo! Zip Lash - 0004000000163000
+- Code of Princess - 0004000000934200 
+- Code Name: S.T.E.A.M. - 0004000000132500
+- Combat of Giants - Dinosaurs 3D - 0004000000035100
+- Conception II: Children of the Seven Stars - 0004000000112C00
+- Crashmo - 00040000000B6E00
+- Creeping Terror - 00040000001CB600
+- Crimson Shroud - 00040000000BBF00
+- Crush 3D - 0004000000040400
+- Cube Creator DX - 00040000001C7F00
+- Culdcept Revolt - 00040000001BEC00 
+- Dead or Alive: Dimensions - 0004000000034F00
+- Deer Drive Legends - 0004000000061F00
+- Dementium Remastered 3D - 0004000000161B00 
+- Denpaningen no RPG: FREE! - 0004000000125D00 
+- Digimon World Re: Digitize Decode - 00040000000AFC00
+- Dillons Dead-Heat Breakers - 00040000001CF300
+- Dillons Rolling Western - 000400000007C400
+- Dillons Rolling Western: The Last Ranger - 00040000000CC500
+- Doctor Lautrec and the Forgotten Knights - 0004000000036800
+- Dopamix - 000400000005DC00
+- Dragon Quest VII - 000400000018F000 / 000400000018EF00
+- Dragon Quest Heroes Rocket Slime 3 - 000400000005C300
+- Dragon Quest Monsters: Terry no Wonderland 3D - 0004000000074600 
+- Dream Trigger 3D  - 0004000000043600
+- Duck Dynasty - 000400000012CE00
+- E.X. Troopers - 0004000000053700 
+- Etrian Mystery Dungeon - 000400000015B200
+- Etrian Odyssey V: Beyond the Myth - 00040000001C5100
+- Etrian Odyssey IV: Legends of the Titan - 00040000000BD300
+- Etrian Odyssey: Nexus - 00040000001D4E00
+- Etrian Odyssey Untold: The Millennium Girl - 00040000000EC700
+- Etrian Odyssey Untold 2 : The Fafnir Knight - 000400000015F200
+- Ever Oasis - 00040000001A4900 / 00040000001A4800
+- Family Tennis 3D -  000400000008BF00
+- Fantasy Life - 0004000000113200
+- Fire Emblem: Awakening - 00040000000A0500
+- Fire Emblem Echoes: Shadow of Valentia - 00040000001B4000
+- Fire Emblem Fates: Special Edition - 0004000000179800
+- Fossil Fighters Frontier - 000400000012DB00 
+- Freakyforms Deluxe: Your Creations, Alive! - 000400000009FA00
+- Fun! Fun! Minigolf TOUCH! - 0004000000086E00
+- Funky Barn 3D - 000400000005A600
+- Generator Rex: Agent of Providence - 0004000000036C00
+- Gon: BakuBakuBakuBaku Adventure - 0004000000074700
+- Gravity Falls: Legends of the Gnome Gemulets - 000400000014D900
+- GUNSLUGS - 000400000019B400
+- GUNSLUGS 2 - 0004000000180200
+- Gurumin 3D - 000400000018C200 
+- Hamatora: Look at Smoking World - 0004000000102E00
+- HarmoKnight - 00040000000C2E00
+- Harvest Moon 3D: A New Beginning - 00040000000A5900
+- Harvest Moon 3D: The Tale of Two Towns - 0004000000047900
+- Hero Bank - 0004000000101300
+- Heroes of Ruin - 0004000000075100
+- Hyperlight EX - 000400000F707F00
+- Hyrule Warriors Legends - 000400000017EA00 / Zelda Musou: Hyrule All-Stars - 000400000017D500
+- Ice Station Z - 0004000000190300
+- Ikachan - 00040000000C4300
+- Iron Fall: Invasion - 000400000015D800
+- Jet Rocket 2 - 0004000000079600
+- Ketzal's Corridors - 0004000000083800
+- Kid Icarus: Uprising - 0004000000030100 / 0004000000030200
+- Kingdom Hearts 3D: Dream Drop Distance - 000400000008D300
+- Kirby Blow Blast - 0004000000196F00
+- Kirby: Planet Robobot - 0004000000183600 
+- Kirby Triple Deluxe - 000400000010C000 
+- Kokuga - 00040000000EAD00
+- Labyrinth No Kanata - 0004000000065C00
+- Langrisser Re: Incarnation TENSEI - 0004000000187F00
+- LBX: Little Battlers eXperience - 0004000000147100
+- LEGO City Undercover: The Chase Begins - 00040000000AD500
+- LEGO Lord of the Rings - 00040000007A900
+- LEGO The Hobbit - 000400000011B800
+- Liberation Maiden - 00040000000BBE00/00040000000BC100 
+- Lifespeed - 000400000F706900
+- Lord of Magna: Maiden Heaven - 0004000000164300 
+- Luigi's Mansion - 00040000001D1900/00040000001D1A00 
+- Luigi's Mansion: Dark Moon - 0004000000055F00/0004000000056500
+- Madden NFL Football - 0004000000035500 
+- Maple Story: Unmei no Shoujo - 0004000000111600
+- Mario and Donkey Kong: Minis on the Move - 00040000000C9D00
+- Mario & Luigi: Paper Jam - 0004000000132700
+- Mario & Luigi: Dream Team - 00040000000D5A00 
+- Mario Tennis Open - 000400000007C700
+- Marvel Super Hero Squad: The Infinity Gauntlet - 0004000000044000
+- Metal Gear Solid 3D - Snake Eater - 0004000000081E00 / 0004000000082400
+- Metroid: Samus Returns - 00040000001BFB00
+- Mighty Switch Force! - 0004000000066300 - WIP!
+- Miitopia - 00040000001B4E00 - TESTED
+- Monster Hunter 3 Ultimate - 00040000000AE400
+- Monster Hunter 4 Ultimate - 0004000000126300 / 0004000000126100 
+- Monster Hunter Stories - 00040000001BC500 / 00040000001BC600 / 000400000016E100
+- Monster Shooter - 0004000000092500 
+- Moon Chroncles - 000400000012E700
+- Mutant Mudds: Deluxe - 0004000000086600
+- Mutant Mudds: Super Challenge - 0004000000165A00
+- Nano Assault - 0004000000047B00 / Nano Assault EX - 00040000000B9E00
+- Naruto Shippuden 3D: The New Era - 0004000000045500
+- Naruto Shippuden: Shinobi Rittai Emaki! Saikyou Ninkai Kessen!!- 0004000000035B00
+- New Super Mario Bros. 2 Gold Edition - 0004000000137E00
+- Nickelodeon Teenage Mutant Ninja Turtles - 00040000000D5B00
+- Ninja Battle Heroes - 000400000013D200
+- One Piece: Unlimited Cruise SP - 0004000000073600
+- One Piece: Unlimited Cruise 2 SP - 0004000000093400
+- Pac-Man and the Ghostly Adventures - 00040000000F1200
+- Pac-Man and the Ghostly Adventures 2 - 0004000000135F00
+- Paper Mario: Sticker Star - 00040000000A5E00 
+- Persona Q: Shadow of the Labyrinth - 0004000000123400
+- Phineas and Ferb: Quest for Cool Stuff  -  00040000000E5B00
+- Phoenix Wright Ace Attorney: Dual Destinies - 00040000000F1400
+- Phoenix Wright Ace Attorney: Spirit of Justice 000400000018F400
+- Picross 3D: Round 2 - 0004000000187D00
+- Pilotwings Resort - 0004000000031C00
+- Planet Crashers - 000400000009C700
+- Pokemon Rumble Blast - 0004000000066C00
+- Pokemon Rumble World - 0004000000185A00
+- Pokemon Super Mystery Dungeon - 0004000000174600
+- Pokemon X - 0004000000055D00
+- Poochy & Yoshis Woolly World - 00040000001A4100
+- Professor Layton and the Azran Legacy - 00040000000F2F00
+- Professor Layton and the Miracle Mask - 00040000000A8500
+- Professor Layton vs. Phoenix Wright: Ace Attorney - 0004000000100700
+- Project X Zone - 00040000000C6400
+- Project X Zone 2 - 0004000000160C00
+- Pushmo - 0004000000068E00
+- Puzzle & Dragons Z: P&D Super Mario Bros. Edition - 0004000000137700 
+- Rabbids Rumble - 0004000000055400
+- Rabbids Travel in Time 3D - 0004000000035700
+- Rage of the Gladiator - 00040000000AAC00
+- Rayman 3D - 0004000000036400
+- Rayman Origins - 0004000000057600
+- Resident Evil: Revelations - 0004000000060200
+- Return to Popolocrois: A story of seasons fairytail - 000400000018CC00
+- Rhythm Heaven Megamix - 000400000018A400
+- Rhythm Thief & the Emperor's Treasure - 0004000000067600
+- Ridge Racer 3D - 0004000000035800 / 0004000000033B00
+- River City: Knights of Justice - 00040000001C0D00
+- River City: Rival Showdown - 00040000001CC600
+- River City: Tokyo Rumble - 0004000000197700
+- Rodea the Sky Soldier - 0004000000168800 
+- Rune Factory 4 - 0004000000766600 / 00040000000D2800
+- Rusty's Real Deal Basebal - 0004000000106400 
+- Sakura Samurai: Art of the Sword - 000400000007CD00
+- Samurai II: Vengeance v1.2 - 000400000FF5FF00 (Unnoficial chinese port)
+- Scooby-Doo! & Looney Tunes Cartoon Universe: Adventure - 000400000012EE00
+- Senran Kagura 2: Deep Crimson - 0004000000165000
+- Shantae and the Pirate's Curse - 00040000000C2900 - WIP!
+- Shingeki No Kyojin 2: Mirai no Zahyou - 00040000001AA200
+- Shin Megami Tensei IV - 00040000000E5C00
+- Shin Megami Tensei IV Apocalypse - 000400000019A200
+- Shin Megami Tensei: Devil Summoner Soul Hackers 00040000000C5600
+- Shin Sangoku Musou VS - 0004000000072A00
+- Shinobi 3D - 0004000000055B00 / 000400000005AA00 
+- Shovel Knight: Treasure Trove 3.0A - 0004000000119A00 / 000400000017E100
+- Silver Falls: 3 Down Stars - 000400000F712200 
+- Silver Falls: Guardians & Metal Exterminators - 000400000F715F00
+- Skater Cat - 00040000000ECB00
+- Skylanders: Spyro's Adventure - 0004000000036E00 
+- Skylanders: Swap Force - 00040000000E6500
+- Skylanders: Trap Team - 0004000000131200
+- Sonic Boom: Fire & Ice - 0004000000161300
+- Sonic Boom: Shattered Crystal - 0004000000127500  
+- Sonic Generations - 0004000000062300
+- Sonic: Lost World - 00040000000C8C00
+- Spiderman: Edge of Time - 0004000000061A00
+- SpongeBob HeroPants - 0004000000154800
+- SpongeBob SquarePants - Plankton's Robotic Revenge - 00040000000F2400
+- Spy Hunter - 000400000009C900
+- Star Fox 64 3D - 0004000000049000
+- Steamworld Dig - 00040000000B7C00
+- Steamworld Dig 2 - 00040000000B7C00
+- Steel Diver - 0004000000032400
+- Steel Diver: Sub Wars v4.1 - 00040000000D7D00 
+- STEEL EMPIRE - 000400000013CD00
+- Stella Glow - 0004000000173700
+- Stretchmo - 0004000000163100  
+- Super Smash Bros. for Nintendo 3DS - 00040000000EDF00 / 00040000000B8B00
+- Super Street Fighter IV: 3D Edition - 0004000000032D00
+- Swords & Darkness - 0004000000146200 
+- Tales of the Abyss - 0004000000061300 / 000400000005D700 
+- Tank Troopers - 000400000017CC00 
+- Tekken 3D: Prime Edition - 0004000000080300
+- Teenage Mutant Ninja Turtles - 000400000012D400
+- Teenage Mutant Ninja Turtles: Danger of the Ooze - 0004000000131D00
+- The Adventures of Tintin: The Secret of the Unicorn - 000400000004A000
+- The Amazing Spider-Man - 0004000000088900
+- The Amazing Spider-Man 2 - 00040000000F4800
+- The Angry Video Game Nerd Adventures - 000400000017FE00
+- The Battle Cats POP! - 000400000018BC00
+- THE DENPA MEN: They Came By Wave - 00040000000A3100
+- THE DENPA MEN 2: Beyond the Waves - 00040000000C3300
+- THE DENPA MEN 3: The Rise of Digitoll - 000400000011DE00
+- The Legend of Legacy - 000400000016DB00
+- The Legend of Zelda: A Link Between Worlds - 00040000000EC400 / 00040000000EC300
+- The Legend of Zelda: Ocarina of Time 3D - 0004000000033500 / 0004000000033400
+- The Legend of Zelda: Tri Force Heroes v3.3.0 - 0004000000176F00
+- The Peanuts Movie: Snoopy's Grand Adventure - 0004000000169900 
+- The Sims 3 Pets - 000400000005A300
+- Theatrhythm Final Fantasy - 0004000000095100
+- Theatrhythm Final Fantasy: Curtain Call - 00040000000FD500
+- Thor: God of Thunder - 0004000000040500 
+- Tokyo Crash Mobs - 00040000000BCB00
+- Tom Clancy's Ghost Recon Shadow Wars - 0004000000035A00
+- Tom Clancys Splinter Cell 3D - 0004000000040100
+- Tomodachi Life - 000400000008C300
+- Toshin Toshi: Girls Gift RPG - 0004000000112000
+- Transformers Prime: The Game - 000400000007FE00
+- Unchained Blades - 000400000009EB00
+- Weapon Shop de Omasse - 0004000000115100 
+- Wind-up Knight 2 - 000400000F702D00
+- WWE All Stars - 0004000000052400
+- Xenoblade 3D - 000400000F700100 / 000400000F700000 / 000400000F700200
+- Yo-Kai Watch - 0004000000167700
+- Yo-Kai Watch 2: Psychic Specters - 00040000001B2700
+- Yo-Kai Watch 3 - 00040000001D6700
+- Yo-kai Watch Blasters: White Dog Squad - 00040000001CEF00
+- Zero Escape: Virtues Last Reward - 0004000000096700
+- Zombie Panic in Wonderland DX - 00040000000F5600
