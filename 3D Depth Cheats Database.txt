@@ -1,0 +1,7726 @@
+3D EFFECT CHEAT CODES BY NANASHIFINAL13 - Huge thanks to SKYRIMER & MOOGLEY for all the testing!
+                                                        
+
+
+IMPORTANT: 
+*The codes are experimental, so you may experience ocasional crashes on some games. If you have anny issue, please report it. That way, i may be able to fix it.
+*You may see black bars on both sides of the upper screen on some games menus when you apply the codes. You also may see some glitches when you use some of the most depth-intense codes.
+*Turn off the code once they are loaded. Some games don't behave well if you left it activated. Some of them, after playing a video scene, may try to return the value to normal. If they can't, the game crash. If this happens, just reapply the code. Some users report the opposite, that the game crash if they turn off the codes, is a hit or miss. As i said, the codes are experimental.
+*Not all games are compatible with  recent version of CTRPF plugin, there's quite a few titles that crash on booting like Mutant Mudds, Gurumin, Aeterno Blade, Ridge Racer, Star Fox 64 3D, etc. Use Luma in-built cheats instead.
+*Despite what i mentioned above about CTRPF plugin, some game codes only work with CTRPF (like Ben 10), Luma cheats tends to be more unstable than CTRPF. So, if one gives you trouble, try the other.
+*Generally speaking, the more you increase the 3D depth, the more unstable a game can behave, so if a code is prone to crash, try a lower depth value. (example:using a Depth + code instead of a Depth +++)
+*Unless you have issues or there's a note on the code indicating otherwise, activate the code when you'r ingame, not in menus.
+* I always try to state if the code was meant to the base game, updated game or if it works for both. But i made a bunch of codes, some for games i don't linger have, so i lost the track of it. If your code is not working on a game with a update, try the base game. Normally, i missed small updates, range 1.5mb  - 30 mb. Most of my games are updated, but i may miss one or two. Codename STEAM is one of the, no support for the patched version for now.
+*Diference between regular, v2 and "Enhanced 3D" codes:
+- The 3D games seems to store the "depth" instructions on more than one addres. Most people use reg. codes without issue, but some report that have no effect on their game. If that's your case, try v2 codes. Im trying to figure that out. (It has been suggested that even if you use the same game region as the one here, the system region must also match, like some cheats on Ps Vita. No idea if this is indeed the case)
+(Some users are reporting a code not working that works not only on my console, but on others testers as well. Im trying to figure this out) 
+- The "Enhanced 3D" codes are just multiple adress combined, (regular + v2) that when are used together, improve the depth even more than reg. or v2 alone. It has a catch: both reg. and v2 codes must work on your game to see the difference. If only one of them works for you, the "Enhanced 3D" will not be better than the reg. or v2 alone.
+
+*Status:
+
+-TESTED: Some other people beside me tested on their consoles and reported that the codes worked as intended.
+ 
+-FULLY TESTED: The game was played from start to end with the code applyed correctly
+
+-BLANK: Inconclusive, needs further testing (Works on my end but no one aside myself has tested it)
+
+
+
+Alliance Alive - 00040000001CCD00
+[3D Effect Permanently Deactivated- Default]
+003B6D90 00000000
+
+[3D Effect Permanently Activated]
+003B6D90 3F800000
+
+* This its not a 3D enhanced depth code, its more like a 3D enabler code. There's some games, like Pocket Card Jockey 3D or Senran Kagura Burst that partially use 3D, but for some reason, the 3D was scrapped from some parts / sections of the game. (Probably, frame drops issues) 
+One of said games is Alliance Alive. Its clear why developers scrapped the effect of most of the game, it reduce your fps to 20. And on demanding battles, like the ending or when doing special attacks can drop even more. Still, i think its pretty cool to see it on 3D.
+
+
+
+Shin Megami Tensei IV Apocalypse - 000400000019A200 - TESTED
+[Parallax Barrier without Depth (Plain 3D)]
+D3000000 00000000
+005F15B4 00000000
+D3000000 08000000
+00279868 00000000
+002F047C 00000000
+D3000000 08279A7C
+60000000 00000000
+B0000000 00000000
+000004E8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005F15B4 41200000
+D3000000 08000000
+00279868 41200000
+002F047C 41200000
+D3000000 08279A7C
+60000000 00000000
+B0000000 00000000
+000004E8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +]
+D3000000 00000000
+005F15B4 41800000
+D3000000 08000000
+00279868 41800000
+002F047C 41800000
+D3000000 08279A7C
+60000000 00000000
+B0000000 00000000
+000004E8 41800000
+D2000000 00000000
+
+[Parallax Barrier with Depth +]
+D3000000 00000000
+005F15B4 41800000
+D3000000 08000000
+00279868 41800000
+002F047C 41800000
+D3000000 08279A7C
+60000000 00000000
+B0000000 00000000
+000004E8 418FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+0062D6E4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ v2 (Deeper3D)]
+D3000000 00000000
+0062D6E4 41A00000
+D2000000 00000000
+
+
+
+Xenoblade 3D - v0/v1.1 000400000F700100/000400000F700000/000400000F700200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004E7B2C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004E7B2C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004E7B2C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004E7B2C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004E7B2C 42100000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+004E7B2C 42200000
+D3000000 00000000
+006B2940 42600000
+D2000000 00000000
+*You may see minor glitchs on the corner of the screen when you move the camera on some scenarios when 3D slider is at max.
+*Also, the enemy's name and health bar may look strange to you, there's no fix for that yet.
+
+
+Dementium Remastered 3D - 0004000000161B00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00273614 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00273614 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00273614 41800000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2(Deeper 3D)]
+D3000000 00000000
+005CB81C 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2(Deeper 3D)]
+D3000000 00000000
+005CB81C 41900000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00273614 41A00000
+005CB81C 42000000
+D2000000 00000000
+
+
+
+Labyrinth No Kanata - 0004000000065C00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00122EAC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00122EAC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00122EAC 41800000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+0030A3D4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+0030A3D4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+0030A3D4 41500000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 08000000
+00122EAC 41800000
+D3000000 00000000
+0030A3D4 41900000
+D2000000 00000000
+
+
+
+Tales of the Abyss - 0004000000061300/000400000005D700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0057FC94 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0057FC94 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0057FC94 41800000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0057FC94 41800000
+0058567C 41900000
+D2000000 00000000
+
+
+
+Shingeki No Kyojin 2: Mirai no Zahyou - 00040000001AA200
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0066F98C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0066F98C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0066F98C 41800000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2(Deeper 3D)]
+D3000000 00000000
+00918778 41B00000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0066F98C 41800000
+00918778 41F00000
+D2000000 00000000
+
+
+
+Persona Q: Shadow of the Labyrinth - 0004000000123400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00613D40 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00613D40 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00613D40 42100000
+D2000000 00000000
+
+
+
+Dragon Quest VII - 000400000018F000 / 000400000018EF00 - FULLY TESTED 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005CB848 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005CB848 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005CB848 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005CB848 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005CB848 42100000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+005CB844 41300000
+D2000000 00000000
+* You need to move to another area/building after activating to see the changes. (With the exception of v2 code. That one let you change the depth without the need to load a new area to see the difference)
+
+
+
+Cave Story 3D - 00040000004A1000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00001208 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00001208 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00001208 41900000
+D2000000 00000000
+
+
+
+LEGO Lord of the Rings - 00040000007A900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003304A0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003304A0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003304A0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003304A0 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+003304A0 42800000
+D2000000 00000000
+
+
+
+Code of Princess - 0004000000934200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00546304 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00546304 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00546304 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00546304 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00546304 42500000
+D2000000 00000000
+
+
+
+Captain America: Super Soldier - 0004000000043A00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006227F0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006227F0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006227F0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006227F0 42000000
+D2000000 00000000
+
+
+
+Yo-Kai Watch v1.0 UNDUB - 0004000000167700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0061F6C8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0061F6C8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0061F6C8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+001AAE74 41900000
+D2000000 00000000
+
+
+
+Yo-Kai Watch v1.2 - 0004000000167700
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006226D0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006226D0 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+001AACA4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+001AACA4 41900000
+D2000000 00000000
+
+
+
+Yo-Kai Watch 2: Psychic Specters - 00040000001B2700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00867CAC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00867CAC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00867CAC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00867CAC 42000000
+D2000000 00000000
+
+
+
+Shin Sangoku Musou VS 1.1 - 0004000000072A00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00601598 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00601598 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00601598 41900000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00601598 41400000
+00606648 41400000
+D2000000 00000000
+
+
+
+Gravity Falls: Legends of the Gnome Gemulets - 000400000014D900
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0013610C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0013610C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0013610C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+0013610C 42000000
+D2000000 00000000
+
+
+
+Rayman Origins - 0004000000057600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+000F7BB0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+000F7BB0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+000F7BB0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+000F7BB0 42200000
+D2000000 00000000
+
+
+
+Batman Arkham Origins: Blackgate - 00040000000D6B00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006CF470 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006CF470 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006CF470 41900000
+D2000000 00000000
+
+
+
+Adventure Time: Finn & Jake Investigations - 000400000015F000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0061FD18 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0061FD18 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0061FD18 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0061FD18 42500000
+D2000000 00000000
+
+
+
+Kingdom Hearts 3D: Dream Drop Distance - 000400000008D300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0055BC08 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0055BC08 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0055BC08 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0055BC08 42300000
+D2000000 00000000
+
+
+
+Super Smash Bros. for Nintendo 3DS v1.1.7 - 00040000000EDF00/00040000000B8B00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00CB0A28 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00CB0A28 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00CB0A28 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00CB0A28 42000000
+D2000000 00000000
+
+
+
+Animal Crossing: New Leaf - Welcome Amiibo 1.5 - 0004000000086300 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00AC43C8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00AC43C8 40C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00AC43C8 41900000
+D2000000 00000000
+
+
+[D3D: L+DOWN, Depth++:L+UP]
+DD000000 00000280
+D3000000 00000000
+00AC43C8 40C00000
+D2000000 00000000
+DD000000 00000240
+D3000000 00000000
+00AC43C8 41900000
+D2000000 00000000
+{For Default 3D: Press L & DPAD DOWN buttons, for Depth++: Press L & DPAD UP buttons.}
+
+*You will see glitches on both sides of the upper screen when on the city. Looks normal on your house/world. Or you can use the code with the button combo to toggle the code off on the town.
+
+
+
+Fantasy Life - 0004000000113200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00777118 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00777118 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00777118 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00777118 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00777118 42200000
+D2000000 00000000
+
+
+
+LEGO The Hobbit - 000400000011B800 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003A8300 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003A8300 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Super3D)]
+D3000000 00000000
+003A8300 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Super3D)]
+D3000000 00000000
+003A8300 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Super3D)]
+D3000000 00000000
+003A8300 42700000
+D2000000 00000000
+*You will see minor glitches on the corner of the screen when you move the camera on some scenarios when 3D slider is at max.
+
+
+
+Metroid: Samus Returns - 00040000001BFB00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007A0A1C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007A0A1C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007A0A1C 41900000
+D2000000 00000000
+
+
+
+Ridge Racer 3D - 0004000000035800 / 0004000000033B00 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+003D6EE8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+003D6EE8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+003D6EE8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+003D6EE8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+00A16C14 42100000
+D2000000 00000000
+
+
+
+Donkey Kong Country Returns 3D - 00040000000CCE00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004F40D0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004F40D0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004F40D0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004F40D0 41C00000
+D2000000 00000000
+
+
+
+The Legend of Zelda: Ocarina of Time 3D (Original, no Rev 1)- 0004000000033500/0004000000033400 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00418F94 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00418F94 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00418F94 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00418F94 42000000
+D2000000 00000000
+
+
+
+Rayman 3D - 0004000000036400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002A5268 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002A5268 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002A5268 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002A5268 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+002A5268 42200000
+D2000000 00000000
+
+
+
+Toshin Toshi: Girls Gift RPG - 0004000000112000
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0040E080 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0040E080 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0040E080 41900000
+D2000000 00000000
+
+
+
+Yo-Kai Watch 3 - 00040000001D6700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00931328 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00931328 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00931328 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00931328 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00931328 42100000
+D2000000 00000000
+
+
+
+Heroes of Ruin - 0004000000075100
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0004AAD8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0004AAD8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0004AAD8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+0004AAD8 42000000
+D2000000 00000000
+
+
+
+Iron Fall: Invasion - 000400000015D800 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003D92FC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003D92FC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003D92FC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003D92FC 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+003E339C 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v3]
+D3000000 00000000
+003E33A4 41A00000
+D2000000 00000000
+
+
+
+Stella Glow - 0004000000173700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+000A3858 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+000A3858 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+000A3858 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+000A3858 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+000A3858 42500000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 08000000
+000A3858 43000000
+D2000000 00000000
+
+
+
+Transformers Prime: The Game - 000400000007FE00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+003F249C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+003F249C 40A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+003F249C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+003F249C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+003F249C 42500000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 08000000
+003F249C 42800000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ v2 (Deeper 3D)]
+D3000000 00000000
+003F38C0 40700000
+D2000000 00000000
+
+
+
+Naruto Shippuden: Shinobi Rittai Emaki! Saikyou Ninkai Kessen!!- 0004000000035B00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0087268C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0087268C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0087268C 41900000
+D2000000 00000000
+* You need to move to another area/building after activating to see the changes.
+
+
+
+Spiderman: Edge of Time - 0004000000061A00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0056FA30 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0056FA30 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0056FA30 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0056FA30 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0056FA30 42100000
+D2000000 00000000
+
+
+
+New Super Mario Bros. 2 Gold Edition - 0004000000137E00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006B45D8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006B45D8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006B45D8 41800000
+D2000000 00000000
+
+[HUD without Depth (No 3D)]
+D3000000 15000000
+00B60F30 00000000
+D2000000 00000000
+
+[HUD with Depth (Normal 3D)]
+D3000000 15000000
+00B60F30 41200000
+D2000000 00000000
+
+[HUD with Depth + (Deeper 3D)]
+D3000000 15000000
+00B60F30 41900000
+D2000000 00000000
+
+[HUD with Depth ++ (Deeper 3D)]
+D3000000 15000000
+00B60F30 42000000
+D2000000 00000000
+
+[HUD with Depth +++ (Deeper 3D)]
+D3000000 15000000
+00B60F30 42500000
+D2000000 00000000
+
+
+
+The Legend of Zelda: A Link Between Worlds - 00040000000EC400 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 16000000
+0030E62C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 16000000
+0030E62C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 16000000
+0030E62C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 16000000
+0030E62C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 16000000
+0030E62C 42800000
+D2000000 00000000
+
+
+
+The Legend of Zelda: A Link Between Worlds - 00040000000EC300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0079D148 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0079D148 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0079D148 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0079D148 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0079D148 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0079D148 40D00000
+D2000000 00000000
+
+
+
+Hamatora: Look at Smoking World - 0004000000102E00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+006AB04C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+006AB04C 40A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+006AB04C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+006AB04C 42000000
+D2000000 00000000
+
+
+
+Maple Story: Unmei no Shoujo - 0004000000111600
+[Parallax Barrier without Depth (No 3D)]
+
+D3000000 00000000
+003C0F54 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003C0F54 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003C0F54 41500000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003C0F54 41700000
+D2000000 00000000
+
+
+
+Rune Factory 4 - 0004000000766600 / 00040000000D2800
+[Parallax Barrier without Depth (No 3D)]
+D3000000 09000000
+0061FFE8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 09000000
+0061FFE8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 09000000
+0061FFE8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 09000000
+0061FFE8 42300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 09000000
+0061FFE8 42800000
+D2000000 00000000
+
+
+
+Pokemon Super Mystery Dungeon - 0004000000174600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 30000000
+00080A5C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 30000000
+00080A5C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 30000000
+00080A5C 41900000
+D2000000 00000000
+
+
+
+Fire Emblem Echoes: Shadow of Valentia - 00040000001B4000 - CTRPF Plugin ONLY!
+[Parallax Barrier without Depth (No 3D)]
+D3000000 31000000
+00A6CE50 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 31000000
+00A6CE50 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 31000000
+00A6CE50 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 31000000
+00A6CE50 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2(Deeper 3D)]
+D3000000 00000000
+0064F7A4 41600000
+D2000000 00000000
+
+
+
+Ice Station Z - 0004000000190300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00419634 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00419634 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 30000000
+00419634 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 30000000
+00419634 42000000
+D2000000 00000000
+
+
+
+Poochy & Yoshis Woolly World - 00040000001A4100 - CTRPF Plugin ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 36000000
+00465BBC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 36000000
+00465BBC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 36000000
+00465BBC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 36000000
+00465BBC 42000000
+D2000000 00000000
+
+Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 36000000
+00465BBC 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2]
+D3000000 00000000
+00C58650 41300000
+D2000000 00000000
+
+
+
+Code Name: S.T.E.A.M. - 0004000000132500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0006F1C0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0006F1C0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0006F1C0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+0006F1C0 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+0006F1C0 42100000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 08000000
+0006F1C0 42200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005F3920 41300000
+D3000000 08000000
+0006F1C0 41400000
+D2000000 00000000
+* It might be too strong for most players. If that's your case, stick with the PB with Depth codes. Also, anything beyond the "Depth ++" will cause a lot of objects to "pop in". Stick with Depth (+) & (++) 
+
+
+
+Code Name: S.T.E.A.M. v1.2 - 0004000000132500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0006DBE8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0006DBE8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0006DBE8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+0006DBE8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+0006DBE8 42100000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 08000000
+0006DBE8 42200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005F43E0 41300000
+D3000000 08000000
+0006DBE8 41400000
+D2000000 00000000
+* It might be too strong for most players. If that's your case, stick with the PB with Depth codes. Also, anything beyond the "Depth ++" will cause a lot of objects to "pop in". Stick with Depth (+) & (++) 
+
+
+
+Castlevania Lords of Shadow: Mirror of Fate - 0004000000096600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 14000000
+002AC1E8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 14000000
+002AC1E8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 14000000
+002AC1E8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 14000000
+002AC1E8 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+0056B8A8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+0056B8A8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+0056B8A8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+0056B8A8 41700000
+D2000000 00000000
+
+[Enhanced 3D)]
+D3000000 00000000
+0056B8A8 41600000
+D3000000 14000000
+002AC1E8 41700000
+D2000000 00000000
+
+
+
+Rabbids Travel in Time 3D - 0004000000035700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 09000000
+00B3A1C4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 09000000
+00B3A1C4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 09000000
+00B3A1C4 41900000
+D2000000 00000000
+
+
+
+Naruto Shippuden: Shinobi Rittai Emaki! Saikyou Ninkai Kessen!! - 0004000000035B00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0035BECC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0035BECC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0035BECC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0035BECC 42000000
+D2000000 00000000
+* You need to move to another area/building after activating to see the changes.
+
+
+
+Sakura Samurai: Art of the Sword - 000400000007CD00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002F367C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002F367C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002F367C 41900000
+D2000000 00000000
+
+
+
+Zombie Panic in Wonderland DX - 00040000000F5600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0064728C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0064728C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0064728C 41900000
+D2000000 00000000
+
+
+
+Crimson Shroud - 00040000000BBF00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00000CE4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00000CE4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00000CE4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00000CE4 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+00000CE4 42500000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+0031B9B0 41A00000
+D2000000 00000000
+
+
+
+The Legend of Legacy - 000400000016DB00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0031D1C0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0031D1C0 3F800000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0031D1C0 40000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0031D1C0 40400000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0031D1C0 40800000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+0036A460 40A00000
+D2000000 00000000
+
+
+
+Yo-kai Watch Blasters: White Dog Squad - 00040000001CEF00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0069769C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0069769C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0069769C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0031D1C0 41F00000
+D2000000 00000000
+
+
+
+Shin Megami Tensei IV - 00040000000E5C00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0049F8D8 00000000
+D3000000 14000000
+00630548 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0049F8D8 41200000
+D3000000 14000000
+00630548 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0049F8D8 41900000
+D3000000 14000000
+00630548 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0049F8D8 41B00000
+D3000000 14000000
+00630548 41B00000
+D2000000 00000000
+
+
+
+NightSky - 0004000000096200
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0016ABD0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0016ABD0 41200000
+D2000000 00000000
+
+
+
+Gurumin 3D - 000400000018C200 - Luma in-built cheats ONLY! - TESTED
+[Enhanced 3D]
+D3000000 00000000
+0033917C 41300000
+D2000000 00000000
+
+
+
+LEGO City Undercover: The Chase Begins - 00040000000AD500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0052A510 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0052A510 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0052A510 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0052A510 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0052A510 42200000
+D2000000 00000000
+
+
+
+Ben 10: Omniverse 2 - 00040000000F2D00 - CTRPF Plugin ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00642FC8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00642FC8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00642FC8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00642FC8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+00642FC8 42200000
+D2000000 00000000
+
+
+
+Dillons Rolling Western - 000400000007C400 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00806570 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00806570 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00806570 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00806570 41A00000
+D2000000 00000000
+
+
+
+Dillons Rolling Western: The Last Ranger - 00040000000CC500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00557028 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00557028 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00557028 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00557028 41A00000
+D2000000 00000000
+
+
+
+Dillons Dead-Heat Breakers - 00040000001CF300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00282D9C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00282D9C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00282D9C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00282D9C 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+00282D9C 42500000
+D2000000 00000000
+
+
+
+Bravely Default - 00040000000FC500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 0808BD54
+60000000 00000000
+B0000000 00000000
+000000C4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 0808BD54
+60000000 00000000
+B0000000 00000000
+000000C4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 0808BD54
+60000000 00000000
+B0000000 00000000
+000000C4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 0808BD54
+60000000 00000000
+B0000000 00000000
+000000C4 41A00000
+D2000000 00000000
+
+
+
+Shovel Knight: Treasure Trove 3.0A - 0004000000119A00 - FULLY TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 008BA1E0
+60000000 00000000
+B0000000 00000000
+000003D4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 008BA1E0
+60000000 00000000
+B0000000 00000000
+000003D4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 008BA1E0
+60000000 00000000
+B0000000 00000000
+000003D4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 008BA1E0
+60000000 00000000
+B0000000 00000000
+000003D4 42000000
+D2000000 00000000
+
+
+
+AeternoBlade - 0004000000084D00 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00A8E478 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00A8E478 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00A8E478 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+00A8E478 42200000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+0032183C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+0032183C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+0032183C 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+0032183C 41700000
+D2000000 00000000
+
+
+
+Freakyforms Deluxe: Your Creations, Alive! - 000400000009FA00
+[Parallax Barrier without Depth(No 3D)]
+D3000000 08000000
+000183A4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+000183A4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+000183A4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+000183A4 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+000183A4 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+000183A4 42500000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0056F4F0 41000000
+D3000000 08000000
+000183A4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+0056F4F0 40000000
+D2000000 00000000
+*Use this in case than the other Depth + cheats don't work
+
+
+
+Generator Rex: Agent of Providence - 0004000000036C00
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+003AA134 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003AA134 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003AA134 41C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003AA134 41900000
+D2000000 00000000
+
+
+
+SpongeBob SquarePants - Plankton's Robotic Revenge - 00040000000F2400 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004EB41C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004EB41C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004EB41C 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004EB41C 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004EB41C 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+004EB41C 40F00000
+D2000000 00000000
+
+
+
+Kirby Blow Blast - 0004000000196F00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 30E80664
+60000000 00000000
+B0000000 00000000
+00000704 00000000
+D3000000 30E80668
+60000000 00000000
+B0000000 00000000
+000002C0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 30E80664
+60000000 00000000
+B0000000 00000000
+00000704 41200000
+D3000000 30E80668
+60000000 00000000
+B0000000 00000000
+000002C0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 30E80664
+60000000 00000000
+B0000000 00000000
+00000704 41900000
+D3000000 30E80668
+60000000 00000000
+B0000000 00000000
+000002C0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 30E80664
+60000000 00000000
+B0000000 00000000
+00000704 42500000
+D3000000 30E80668
+60000000 00000000
+B0000000 00000000
+000002C0 42500000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00360BC8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00360BC8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00360BC8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00360BC8 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+00360BC8 40C00000
+D2000000 00000000
+
+
+
+Return to Popolocrois: A story of seasons fairytail - 000400000018CC00 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 0F000000
+00FFEF00 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 0F000000
+00FFEF00 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 0F000000
+00FFEF00 41900000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+00FFEF00 42000000
+D2000000 00000000
+
+
+
+3D Classics: Kirbys Adventure - 0004000000054600 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+002F9C18 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+002F9C18 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+002F9C18 41900000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+002F9C18 42200000
+D2000000 00000000
+
+
+
+3D Classics: Kid Icarus - 0004000000054200 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+0022A238 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+0022A238 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+007702A8 41900000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+0022A238 42000000
+D2000000 00000000
+
+
+
+Monster Shooter - 0004000000092500
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+0801C5A0 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+0801C5A0 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+0801C5A0 41900000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+0801C5A0 42000000
+D2000000 00000000
+
+[3D Depth +++]
+D3000000 00000000
+0801C5A0 42200000
+D2000000 00000000
+
+
+
+Rodea the Sky Soldier - 0004000000168800 - RECOMMENDED Luma in-built cheats - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+00449B44 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+00449B44 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+00449B44 41900000
+D2000000 00000000
+
+[3D Depth +++]
+D3000000 00000000
+00449B44 42000000
+D2000000 00000000
+
+[3D Depth ++++]
+D3000000 00000000
+00449B44 42200000
+D2000000 00000000
+
+[3D Depth +++++]
+D3000000 00000000
+00449B44 42400000
+D2000000 00000000
+
+[3D Depth ++++++]
+D3000000 00000000
+00449B44 42800000
+D2000000 00000000
+
+[3D Depth +++++++]
+D3000000 00000000
+00449B44 42F00000
+D2000000 00000000
+
+[Parallax Barrier, No 3D Depth v2]
+D3000000 00000000
+0044C458 473851EC
+D2000000 00000000
+
+[3D Depth Default v2]
+D3000000 00000000
+0044C458 423851EC
+D2000000 00000000
+
+[3D Depth + v2]
+D3000000 00000000
+0044C458 41300000
+D2000000 00000000
+
+[3D Depth +++ v2]
+D3000000 00000000
+0044C458 40300000
+D2000000 00000000
+
+[3D Depth ++++ v2]
+D3000000 00000000
+0044C458 40000000
+D2000000 00000000
+
+
+
+Conception II: Children of the Seven Stars - 0004000000112C00 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+007702A8 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+007702A8 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+007702A8 41900000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+007702A8 42100000
+D2000000 00000000
+
+
+
+Tomodachi Life - 000400000008C300 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 08000000
+0020AB08 00000000
+00214608 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 08000000
+0020AB08 41200000
+00214608 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 08000000
+0020AB08 41500000
+00214608 41500000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 08000000
+0020AB08 419FFFFF
+00214608 419FFFFF
+D2000000 00000000
+
+
+
+Moon Chroncles - 000400000012E700 - TESTED
+[Parallax Barrier, No 3D Depth]
+D3000000 00000000
+002F1DD0 00000000
+D2000000 00000000
+
+[3D Depth Default]
+D3000000 00000000
+002F1DD0 41200000
+D2000000 00000000
+
+[3D Depth +]
+D3000000 00000000
+002F1DD0 41500000
+D2000000 00000000
+
+[3D Depth ++]
+D3000000 00000000
+002F1DD0 41900000
+D2000000 00000000
+
+[3D Depth ++ v2]
+D3000000 00000000
+0095F8C8 41600000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+002F1DD0 41A00000
+0095F8C8 42000000
+D2000000 00000000
+
+
+
+E.X. Troopers - 0004000000053700 (Japan, NO ENGLISH PATCH)
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+001E90E0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+001E90E0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+001E90E0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+001E90E0 41D00000
+D2000000 00000000
+
+[3D Pop Out (Normal 3D)]
+D3000000 08000000
+001E90E4 41C80000
+D2000000 00000000
+
+[3D Pop Out + (Closer 3D)]
+D3000000 08000000
+001E90E4 42C80000
+D2000000 00000000
+
+[Enhaced 3D Effect]
+D3000000 08000000
+001E90E0 41D00000
+001E90E4 41C80000
+D2000000 00000000
+
+
+
+E.X. Troopers - 0004000000053700 (Japan, FAN TRANSLATORS INT. ENGLISH PATCH v1.01 &1.02) - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+001ED250 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+001ED250 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+001ED250 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+001ED250 41D00000
+D2000000 00000000
+
+[3D Pop Out (Normal 3D)]
+D3000000 08000000
+001ED254 41C80000
+D2000000 00000000
+
+[3D Pop Out + (Closer 3D)]
+D3000000 08000000
+001ED254 42C80000
+D2000000 00000000
+
+[Enhaced 3D Effect]
+D3000000 08000000
+001ED250 41D00000
+001ED254 41C80000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+009B23DC 42100000
+D3000000 08000000
+001ED250 41D00000
+001ED254 41C80000
+D2000000 00000000
+*The "Enhanced 3D +" is just a poc, of how much we can push the depth. I will mess up with the comic-like scenes. Is not intended for playing.
+
+
+
+The Adventures of Tintin: The Secret of the Unicorn - 000400000004A000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007FFB8C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007FFB8C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007FFB8C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+007FFB8C 42500000
+D2000000 00000000
+
+
+
+Hyrule Warriors Legends - 000400000017EA00 (with Update v1.6) / Zelda Musou: Hyrule All-Stars - 000400000017D500 (Japan, English patched, with Update v1.6) - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0089F70C 00000000
+D3000000 08000000
+0081BFC0 00000000
+0081C134 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0089F70C 41200000
+D3000000 08000000
+0081BFC0 41200000
+0081C134 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0089F70C 41900000
+D3000000 08000000
+0081BFC0 41900000
+0081C134 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0089F70C 41D00000
+D3000000 08000000
+0081BFC0 41D00000
+0081C134 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0089F70C 42000000
+D3000000 08000000
+0081BFC0 42000000
+0081C134 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+0089F70C 42200000
+D3000000 08000000
+0081BFC0 42200000
+0081C134 42200000
+D2000000 00000000
+
+
+
+Luigis Mansion: Dark Moon - 0004000000055F00/0004000000056500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+009A5BF8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+009A5BF8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+009A5BF8 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+009A5BF8 412FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+009A5BF8 41100000
+D2000000 00000000
+
+
+
+Luigis Mansion 1 - 00040000001D1900/00040000001D1A00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00507A5C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00507A5C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00507A5C 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00507A5C 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00507A5C 415FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00507A5C 413FFFFF
+D2000000 00000000
+*The "Parallax Barrier with Depth +" is the most optimal code. The rest works fine, but the more you increase the depth, the more texture despawning occurs.
+
+
+
+Ever Oasis - 00040000001A4900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00728DE0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00728DE0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00728DE0 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00728DE0 415FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00728DE0 412FFFFF
+D2000000 00000000
+
+
+
+Ever Oasis v1.1 - 00040000001A4800
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00729DE0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00729DE0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00729DE0 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00729DE0 41500000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00729DE0 41300000
+D2000000 00000000
+
+
+
+Kid Icarus: Uprising - 0004000000030100/0004000000030200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00DF5A0C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00DF5A0C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00DF5A0C 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00DF5A0C 418FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00DF5A0C 41700000
+D2000000 00000000
+
+
+
+The Amazing Spider-Man - 0004000000088900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007949F4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007949F4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007949F4 419851EC
+D2000000 00000000
+
+
+
+Thor: God of Thunder - 0004000000040500 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007CF534 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007CF534 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007CF534 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+007CF534 410FFFFF
+D2000000 00000000
+
+
+
+Kirby: Planet Robobot - 0004000000183600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0071C870 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0071C870 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0071C870 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0071C870 413FFFFF
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0071C870 41000000
+D2000000 00000000
+
+
+
+Kirby Triple Deluxe - 000400000010C000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0063DA30 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0063DA30 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0063DA30 41B00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0063DA30 41AFFFFF
+D2000000 00000000
+
+
+
+Silver Falls: 3 Down Stars v1.6.9 - 000400000F712200 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+008DFDE0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+008DFDE0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 01000000
+008DFDE0 41B00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 01000000
+008DFDE0 41AFFFFF
+D2000000 00000000
+
+
+
+Mario Tennis Open - 000400000007C700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005ABF10 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005ABF10 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005ABF10 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005ABF10 41700000
+D2000000 00000000
+
+
+
+Monster Hunter Stories v.1.3.0 - 00040000001BC500/00040000001BC600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00C399D8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00C399D8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00C399D8 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00C399D8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00C399D8 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00C399D8 40F00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++++ (Deeper 3D)]
+D3000000 00000000
+00C399D8 40A00000
+D2000000 00000000
+* Don't recommend using the Depth (++++) and (+++++). Stick with the (+++), it has the best depth/poping textures ratio.
+
+
+Monster Hunter Stories v.1.3.0 - 000400000016E100 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00C57784 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00C57784 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00C57784 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00C57784 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00C57784 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00C57784 40F00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++++ (Deeper 3D)]
+D3000000 00000000
+00C57784 40A00000
+D2000000 00000000
+* Don't recommend using the Depth (++++) and (+++++). Stick with the (+++), it has the best depth/poping textures ratio.
+
+
+
+Dragon Quest Monsters: Terry no Wonderland 3D - 0004000000074600 (Japan, Cartridge ONLY - LayeredFS ENGLISH PATCH v1.2 )
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005E7C20 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005E7C20 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005E7C20 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005E7C20 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005E7C20 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+005E7C20 40000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++++ (Deeper 3D)]
+D3000000 00000000
+005E7C20 3F800000
+D2000000 00000000
+
+
+
+Dragon Quest Monsters: Terry no Wonderland 3D - 0004000000074600 (Japan, DIGITAL ONLY - ENGLISH PATCHED v1.2) - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005E7C28 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005E7C28 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005E7C28 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005E7C28 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005E7C28 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+005E7C28 40000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++++ (Deeper 3D)]
+D3000000 00000000
+005E7C28 3F800000
+D2000000 00000000
+*Put the 3D Slider at minimum on the game scenes, specially the intro. The "pop" effect is too strong, also it cause image splitting. There's no fix for now, and probably it will never be. I spent more time toying with the 3D values than any other game, maybe someone more skilled than me can do something about it.
+
+
+
+Paper Mario: Sticker Star - 00040000000A5E00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004894A8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004894A8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004894A8 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004894A8 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004894A8 41300000
+D2000000 00000000
+
+
+
+Shinobi 3D - 0004000000055B00/000400000005AA00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004E9540 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004E9540 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004E9540 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004E9540 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004E9540 41300000
+D2000000 00000000
+
+
+
+Tom Clancys Splinter Cell 3D - 0004000000040100 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006E0AA0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006E0AA0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006E0AA0 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006E0AA0 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+006E0AA0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+006E0AA0 41000000
+D2000000 00000000
+
+
+
+River City: Knights of Justice - 00040000001C0D00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002E0DE0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002E0DE0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002E0DE0 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002E0DE0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+002E0DE0 40D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+002E0DE0 40300000
+D2000000 00000000
+
+
+
+Lord of Magna: Maiden Heaven - 0004000000164300 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00344038 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00344038 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00344038 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00344038 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00344038 40D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00344038 40300000
+D2000000 00000000
+
+
+
+Silver Falls: Guardians & Metal Exterminators - 000400000F715F00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+009C4C70 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+009C4C70 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 01000000
+009C4C70 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 01000000
+009C4C70 41F00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 01000000
+009C4C70 41D00000
+D2000000 00000000
+
+
+
+Dragon Quest Heroes Rocket Slime 3 (Japan, English Patched) - 000400000005C300 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004F8548 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004F8548 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004F8548 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004F8548 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004F8548 41300000
+D2000000 00000000
+
+
+
+Azure Striker Gunvolt: Striker Pack 1.2 - 00040000001A5600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0038DD1C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0038DD1C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0038DD1C 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0038DD1C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0038DD1C 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00344038 40300000
+D2000000 00000000
+
+* Works for both games on the pack. Apply the cheat at game selection screen.
+
+
+
+Senran Kagura 2: Deep Crimson - 0004000000165000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0056478C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0056478C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0056478C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0056478C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0056478C 41DFFFFF
+D2000000 00000000
+
+* Needs a code to fix some HUD related issues like the subtitles.
+
+
+
+Tank Troopers - 000400000017CC00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005F3B4C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005F3B4C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005F3B4C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005F3B4C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005F3B4C 42200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005F3B48 42000000
+005F3B4C 42200000
+D2000000 00000000
+
+
+
+Lifespeed - 000400000F706900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0055E198 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0055E198 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0055E198 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0055E198 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0055E198 40DFFFFF
+D2000000 00000000
+
+
+
+Monster Hunter 4 Ultimate v1.1- 0004000000126300 / 0004000000126100 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+001C6730 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+001C6730 40F00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+001C6730 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+001C6730 41900000
+D2000000 00000000
+
+[Enhanced 3D OFF]
+D3000000 01000000
+001115C4 423851EC
+D3000000 08000000
+001C6730 40F00000
+001C6734 42C80000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 01000000
+001115C4 42086000
+D3000000 08000000
+001C6730 41600000
+001C6734 42400000
+D2000000 00000000
+
+[Enhanced 3D ++]
+D3000000 01000000
+001115C4 419FFFFF
+D3000000 08000000
+001C6730 41500000
+001C6734 42400000
+D2000000 00000000
+
+[Enhanced 3D +++]
+D3000000 01000000
+001115C4 418FFFFF
+D3000000 08000000
+001C6730 41600000
+001C6734 42400000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 01000000
+001115C4 473851EC
+D3000000 08000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 01000000
+001115C4 423851EC
+D3000000 08000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 01000000
+001115C4 41900000
+D3000000 08000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 01000000
+001115C4 41700000
+D3000000 08000000
+
+
+
+Crush 3D - 0004000000040400 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+002E26A8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002E26A8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002E26A8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002E26A8 41600000
+D2000000 00000000
+
+
+
+Chibi-Robo! Zip Lash - 0004000000163000 - TESTED
+[Default 3D]
+D3000000 00000000
+005EFB18 423851EC
+D3000000 08000000
+0025794C 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005EFB18 41300000
+D3000000 08000000
+0025794C 41600000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+005EFB18 41500000
+D3000000 08000000
+0025794C 41900000
+D2000000 00000000
+* I reccomend the normal Enhanced code, not the (+) one. With the (+), you will see something that weren't meant to be seen, like the "ends" of the walls of the spaceship  
+
+
+
+Jett Rocket 2 - 0004000000079600 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+0025E064 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0025E064 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0025E064 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0025E064 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0025E064 40A00000
+D2000000 00000000
+
+
+
+Unchained Blades - 000400000009EB00 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+00420284 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00420284 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00420284 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00420284 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00420284 40A00000
+D2000000 00000000
+
+
+
+Project X Zone - 00040000000C6400 - TESTED
+[Default 3D]
+D3000000 00000000
+003EAC00 423851EC
+D3000000 08000000
+00319A70 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+003EAC00 41100000
+D3000000 08000000
+00319A70 41B00000
+D2000000 00000000
+
+
+
+THE DENPA MEN: They Came By Wave - 00040000000A3100
+[Default 3D]
+D3000000 00000000
+0033C804 423851EC
+D3000000 08000000
+0031A6DC 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0033C804 41900000
+D3000000 08000000
+0031A6DC 41500000
+D2000000 00000000
+
+[Enhanced 3D+]
+D3000000 00000000
+0033C804 41700000
+D3000000 08000000
+0031A6DC 41500000
+D2000000 00000000
+
+[Enhanced 3D + ]
+D3000000 00000000
+0033C804 41700000
+D3000000 08000000
+0031A6DC 41900000
+D2000000 00000000
+* Don't use it or use it with the slider at minimum on the antenna tower. The 3D is to strong there and makes it hard to catch Denpa men.
+* Also, i reccomend the normal Enhanced code or the (+) , not the (++) one, to avoid o avoid glitching textures, texture and model pop-in, texture spawns and despawns, etc.  
+
+
+
+Miitopia - 00040000001B4E00 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+009345E0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+009345E0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+009345E0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+009345E0 40A00000
+D2000000 00000000
+
+
+
+River City: Tokyo Rumble - 0004000000197700 - TESTED
+[Default 3D]
+D3000000 00000000
+0045D9DC 42780000
+0045D9E0 43908000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0045D9DC 44900000
+0045D9E0 43500000
+D2000000 00000000
+
+
+
+River City: Rival Showdown - 00040000001CC600 - TESTED
+[Default 3D]
+D3000000 00000000
+00AE2E9C 42780000
+00AE2EA0 43908000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+00AE2E9C 43800000
+00AE2EA0 43500000
+D2000000 00000000
+
+
+
+
+Nickelodeon Teenage Mutant Ninja Turtles - 00040000000D5B00 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+003F008C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003F008C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003F008C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003F008C 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+003F008C 42500000
+D2000000 00000000
+
+
+
+Pushmo - 0004000000068E00 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+002DBD34 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002DBD34 42780000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002DBD34 43000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002DBD34 43300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+002DBD34 43700000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+002DBD34 43700000
+002DBD40 42A00000
+D2000000 00000000
+
+
+
+Swords & Darkness - 0004000000146200 - TESTED
+[Default 3D]
+D3000000 00000000
+003A0FF4 42780000
+003A0FF8 43908000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+003A0FF4 43800000
+003A0FF8 43500000
+D2000000 00000000
+
+
+
+The Battle Cats POP! - 000400000018BC00 - TESTED
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002C13D0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002C13D0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002C13D0 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002C13D0 41300000
+D2000000 00000000
+
+
+
+Crashmo - 00040000000B6E00 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+0034BEEC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0034BEEC 42780000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0034BEEC 43200000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0034BEEC 43500000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0034BEEC 43200000
+0034BEF0 43500000
+D2000000 00000000
+
+
+
+
+Stretchmo - 0004000000163100 - TESTED
+[Parallax Barrier without Depth(No 3D)]
+D3000000 00000000
+0036B6A4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0036B6A4 42780000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0036B6A4 43200000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0036B6A4 43500000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0036B6A4 43200000
+0036B6A8 43500000
+D2000000 00000000
+
+
+
+Naruto Shippuden 3D: The New Era - 0004000000045500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+00874C6C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+00874C6C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+00874C6C 41900000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+003543D8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+003543D8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+003543D8 41A00000
+D2000000 00000000
+* You need to move to another area/building after activating to see the changes.
+
+
+
+Marvel Super Hero Squad: The Infinity Gauntlet - 0004000000044000 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00414EF8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00414EF8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00414EF8 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00414EF8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00414EF8 41100000
+D2000000 00000000
+* Do not activate on menu, load your game first.
+
+
+Teenage Mutant Ninja Turtles - 000400000012D400
+[Default 3D]
+D3000000 00000000
+0034B8E4 423851EC
+0034B8E8 41200000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0034B8E4 41500000
+0034B8E8 41700000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+0034B8E4 41300000
+0034B8E8 41A00000
+D2000000 00000000
+
+
+
+Shovel Knight: Treasure Trove 3.0A - 000400000017E100
+[Parallax Barrier without Depth (No 3D)]
+D3000000 008BB570
+60000000 00000000
+B0000000 00000000
+000003C4 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 008BB570
+60000000 00000000
+B0000000 00000000
+000003C4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 008BB570
+60000000 00000000
+B0000000 00000000
+000003C4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 008BB570
+60000000 00000000
+B0000000 00000000
+000003C4 42000000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+008F1FF0 41B00000
+D2000000 00000000
+
+
+
+Adventure Time: Explore the Dungeon Because I DONT KNOW! v1.1 -  00040000000ECD00  - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0062B9D4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0062B9D4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0062B9D4 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0062B9D4 41000000
+D2000000 00000000
+
+
+
+Phineas and Ferb: Quest for Cool Stuff -  00040000000E5B00  - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004EBC4C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004EBC4C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004EBC4C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004EBC4C 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004EBC4C 40300000
+D2000000 00000000
+
+
+
+Pac-Man and the Ghostly Adventures - 00040000000F1200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003F2534 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003F2534 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003F2534 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003F2534 41000000
+D2000000 00000000
+
+
+
+Pac-Man and the Ghostly Adventures 2 - 0004000000135F00  - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00573300 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00573300 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00573300 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00573300 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+006268A0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+006268A0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+006268A0 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+006268A0 41300000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00573300 41200000
+006268A0 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+00573300 41B00000
+006268A0 41300000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+00573300 42000000
+006268A0 41300000
+D2000000 00000000
+
+
+
+Liberation Maiden - 00040000000BBE00/00040000000BC100 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002D22A4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002D22A4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002D22A4 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002D22A4 41000000
+D2000000 00000000
+
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+002D22A4 40800000
+D2000000 00000000
+
+
+
+Teenage Mutant Ninja Turtles: Danger of the Ooze - 0004000000131D00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005EBB04 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005EBB04 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005EBB04 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005EBB04 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005EBB04 41000000
+D2000000 00000000
+
+
+
+One Piece: Unlimited Cruise SP - 0004000000073600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00407F50 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00407F50 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00407F50 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00407F50 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+004444C4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+004444C4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+004444C4 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+004444C4 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00407F50 41200000
+004444C4 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+00407F50 41800000
+004444C4 42000000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+00407F50 42000000
+004444C4 42000000
+D2000000 00000000
+
+
+
+
+One Piece: Unlimited Cruise 2 SP - 0004000000093400 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0040CFEC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0040CFEC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0040CFEC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0040CFEC 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+0044956C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+0044956C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+0044956C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+0044956C 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+0040CFEC 41200000
+0044956C 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+0040CFEC 41800000
+0044956C 42000000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+0040CFEC 42000000
+0044956C 42000000
+D2000000 00000000
+
+
+
+Cartoon Network: Punch Time Explosion - 0004000000043900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00358F78 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00358F78 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00358F78 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00358F78 42000000
+D2000000 00000000
+
+
+
+Cube Creator DX - 00040000001C7F00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00533BB8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00533BB8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00533BB8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00533BB8 41000000
+D2000000 00000000
+
+
+
+Metal Gear Solid 3D - Snake Eater v1.1 - 0004000000081E00 - RECOMMENDED Luma in-built cheats - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00A878D8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00A878D8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00A878D8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00A878D8 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00AA450C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00AA450C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00AA450C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00AA450C 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00A878D8 41200000
+00AA450C 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+00A878D8 41800000
+00AA450C 41F00000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+00A878D8 41900000
+00AA450C 41D00000
+D2000000 00000000
+
+
+
+Metal Gear Solid 3D - Snake Eater - 0004000000082400 - RECOMMENDED Luma in-built cheats
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00A69BD0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00A69BD0 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00A69BD0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00A69BD0 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00A69BCC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00A69BCC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00A69BCC 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00A69BCC 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00A69BD0 41200000
+00A69BCC 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00A69BD0 41800000
+00A69BCC 41F00000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+00A69BD0 41900000
+00A69BCC 41D00000
+D2000000 00000000
+
+
+
+Attack of the Friday Monsters! A Tokyo Tale - 00040000000E7600 - Luma in-built cheats ONLY! - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002A6D00 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002A6D00 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002A6D00 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002A6D00 41300000
+D2000000 00000000
+
+
+
+HarmoKnight - 00040000000C2E00 Luma in-built cheats ONLY!  - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002175D4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002175D4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002175D4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002175D4 41300000
+D2000000 00000000
+
+
+
+Dead or Alive: Dimensions - 0004000000034F00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+008354F8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+008354F8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+008354F8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+008354F8 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+008354F8 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+008354F8 42500000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00882A80 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00882A80 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00882A80 42100000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00882A80 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+008354F8 41200000
+00882A80 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+008354F8 41900000
+00882A80 41300000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+008354F8 42500000
+00882A80 42100000
+D2000000 00000000
+
+*This game already has an excellent 3D effect, i was just wandering if we can push it farther. The "pop out" effect is fantastic, what i wanted was to increase the "depth". The codes may be to strong (and unnecessary) for most players.
+
+
+
+
+Attack on Titan: Humanity in Chains - 0004000000131E00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0058398C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0058398C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0058398C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0058398C 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+008B9620 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+008B9620 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+008B9620 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+008B9620 41600000
+D2000000 00000000
+
+
+
+Ninja Battle Heroes - 000400000013D200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0021EA38 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0021EA38 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0021EA38 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0021EA38 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0021EA38 40900000
+D2000000 00000000
+*Use in battle only. On menus put the 3D slider at minimum. (the code really mess up with the menus)
+
+
+
+LBX: Little Battlers eXperience - 0004000000147100 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+004B1C48 00000000
+004D4AC8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+004B1C48 41200000
+004D4AC8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+004B1C48 41900000
+004D4AC8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+004B1C48 42200000
+004D4AC8 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+004B1C48 42A00000
+004D4AC8 42A00000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+006A1BEC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+006A1BEC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+006A1BEC 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+006A1BEC 40D00000
+D2000000 00000000
+
+[Default 3D]
+D3000000 08000000
+004B1C48 41200000
+004D4AC8 41200000
+D3000000 00000000
+006A1BEC 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 08000000
+004B1C48 42000000
+004D4AC8 42000000
+D3000000 00000000
+006A1BEC 41600000
+D2000000 00000000
+
+[Enhanced 3D - Fix]
+D3000000 08000000
+004B1C48 41200000
+004D4AC8 42000000
+D3000000 00000000
+006A1BEC 41600000
+D2000000 00000000
+
+[HUD Elements & Portraits - Weak]
+D3000000 08000000
+004B1C48 41200000
+D2000000 00000000
+
+[HUD Elements & Portraits - Normal]
+D3000000 08000000
+004B1C48 41200000
+D2000000 00000000
+
+[HUD Elements & Portraits - Strong]
+D3000000 08000000
+004B1C48 42000000
+D2000000 00000000
+*The "Enhanced 3D - Fix" reduce the value of the HUD elements (and chr. portraits) so they are less annoying. If you don't know what im talking about, enable the "Enhanced 3D" and press star on the game. The PAUSE menu will be an eyesore.
+*If you are not satisfied with the HUD elements depth, you can use one of the last 3 codes. First enable whatever depth code you want, and then the HUD codes.
+*The PB with Depth +/++ may be the best 3D for most users. (Paired with HUD Elements - Weak)
+
+
+
+Sonic Boom: Fire & Ice - 0004000000161300 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00559B7C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00559B7C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00559B7C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00559B7C 40C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00559B7C 40600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00559B7C 40300000
+D2000000 00000000
+*The "PB with Depth ++" is the best in my opinion, the other ones are a little intense for most people.
+
+
+
+
+Sonic Boom: Shattered Crystal - 0004000000127500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0047BCAC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0047BCAC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0047BCAC 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0047BCAC 40C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0047BCAC 40600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+0047BCAC 40300000
+D2000000 00000000
+*Same advice as with Sonic Boom: Fire & Ice.
+
+
+
+Scooby-Doo! & Looney Tunes Cartoon Universe: Adventure - 000400000012EE00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0028F0A4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0028F0A4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0028F0A4 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0028F0A4 41300000
+D2000000 00000000
+
+
+
+Ace Combat: Assault Horizon Legacy + - 000400000015C000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004EBE88 00000000
+004EBFB4 00000000
+004EBF50 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004EBE88 41200000
+004EBFB4 41200000
+004EBF50 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004EBE88 41900000
+004EBFB4 41900000
+004EBF50 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004EBE88 42000000
+004EBFB4 42000000
+004EBF50 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+005FA63C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+005FA63C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+005FA63C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+005FA63C 41600000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+004EBE88 41200000
+004EBFB4 41200000
+004EBF50 41200000
+005FA63C 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+004EBE88 41400000
+004EBFB4 41400000
+004EBF50 41400000
+005FA63C 42000000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+004EBE88 41500000
+004EBFB4 41500000
+004EBF50 41500000
+005FA63C 41900000
+D2000000 00000000
+*You may see minor glitchs or textures poping out of nowhere on the the screen with the codes enabled and the 3D slider at max.
+
+
+
+Spy Hunter - 000400000009C900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002E58B8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002E58B8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002E58B8 42500000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002E58B8 42A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+002E58B8 43000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+003302F8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+003302F8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+003302F8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+003302F8 40900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+002E58B8 41200000
+003302F8 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+002E58B8 42000000
+003302F8 41400000
+D2000000 00000000
+
+
+
+The Peanuts Movie: Snoopy's Grand Adventure - 0004000000169900 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+008F0058 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+008F0058 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+008F0058 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+008F0058 41600000
+D2000000 00000000
+
+
+
+The Sims 3 Pets - 000400000005A300 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00556CFC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00556CFC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00556CFC 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00556CFC 41900000
+D2000000 00000000
+
+
+
+SpongeBob HeroPants - 0004000000154800 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+008EF054 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+008EF054 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+008EF054 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+008EF054 41700000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+008EF054 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+008EF054 40900000
+D2000000 00000000
+
+
+
+Rage of the Gladiator - 00040000000AAC00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004B3CBC 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004B3CBC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004B3CBC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004B3CBC 41F00000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+004C5838 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+004C5838 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+004C5838 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+004C5838 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+004B3CBC 41200000
+004C5838 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+004B3CBC 41B00000
+004C5838 41F00000
+D2000000 00000000
+
+
+
+Project X Zone 2 - 0004000000160C00 - TESTED
+[Default 3D]
+D3000000 00000000
+0036E2F0 423851EC
+D3000000 30000000
+000F6704 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0036E2F0 41100000
+D3000000 30000000
+000F6704 41B00000
+D2000000 00000000
+
+
+
+Blast 'Em Bunnies - 0004000000107700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002FC534 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002FC534 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002FC534 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002FC534 41300000
+D2000000 00000000
+
+
+
+Digimon World Re:Digitize Decode (Japan, Digital version - English Translation) - 00040000000AFC00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00538F48 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00538F48 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00538F48 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00538F48 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00538F48 41000000
+D2000000 00000000
+
+
+
+Madden NFL Football - 0004000000035500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005C6C3C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005C6C3C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005C6C3C 41B00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005C6C3C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005C6C3C 41000000
+D2000000 00000000
+
+
+
+WWE All Stars - 0004000000052400 -TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0001A450 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0001A450 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0001A450 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+0001A450 42000000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00483B28 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00483B28 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00483B28 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00483B28 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ v2 (Deeper 3D)]
+D3000000 00000000
+005C6C3C 41000000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00483B28 423851EC
+D3000000 08000000
+0001A450 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00483B28 41B00000
+D3000000 08000000
+0001A450 42000000
+D2000000 00000000
+
+
+
+Ikachan - 00040000000C4300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00128D3C 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00128D3C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00128D3C 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00128D3C 42000000
+D2000000 00000000
+
+
+
+
+Planet Crashers - 000400000009C700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0038267C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0038267C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0038267C 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0038267C 41300000
+D2000000 00000000
+
+
+
+Star Fox 64 3D - 0004000000049000 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00A01F58 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00A01F58 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00A01F58 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00A01F58 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00A01F58 41000000
+D2000000 00000000
+*The "Depth +" is the most balanced one.
+
+
+
+Zero Escape: Virtues Last Reward - 0004000000096700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003F5C70 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003F5C70 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003F5C70 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003F5C70 42200000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00400080 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00400080 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00400080 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+00400080 41300000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+003F5C70 41200000
+00400080 423851EC
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+003F5C70 41500000
+00400080 41300000
+D2000000 00000000
+
+[Enhaced 3D +]
+D3000000 00000000
+003F5C70 41900000
+00400080 41300000
+D2000000 00000000
+
+
+
+Ketzal's Corridors - 0004000000083800 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003C1994 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003C1994 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003C1994 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+003C1994 41600000
+D2000000 00000000
+
+
+
+Nano Assault - 0004000000047B00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002BBA28 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002BBA28 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002BBA28 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002BBA28 41600000
+D2000000 00000000
+
+
+
+Nano Assault EX - 00040000000B9E00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002F96EC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002F96EC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002F96EC 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002F96EC 41600000
+D2000000 00000000
+
+
+
+Pilotwings Resort - 0004000000031C00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0033C0A4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0033C0A4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0033C0A4 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0033C0A4 41900000
+D2000000 00000000
+
+
+
+Gon: BakuBakuBakuBaku Adventure - 0004000000074700 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004180DC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004180DC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004180DC 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004180DC 40900000
+D2000000 00000000
+
+
+
+
+Tom Clancy's Ghost Recon Shadow Wars - 0004000000035A00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00503BE8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00503BE8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00503BE8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00503BE8 41000000
+D2000000 00000000
+
+
+
+Skylanders: Spyro's Adventure - 0004000000036E00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00597E94 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00597E94 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00597E94 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00597E94 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00597E94 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+00597E94 40E00000
+D2000000 00000000
+*The "Parallax Barrier with Depth +" and "Depth ++" are the most optimal code. The rest works fine, but the more you increase the depth, the more object spawning/despawning occurs. Also, no more black bars on the side of the loading screens with the Depth (+) & (++)
+
+
+
+Skylanders Swap Force - 00040000000E6500 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005BDE9C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005BDE9C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005BDE9C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005BDE9C 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005BDE9C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+005BDE9C 40E00000
+D2000000 00000000
+*The "Parallax Barrier with Depth +" and "Depth ++" are the most optimal code. The rest works fine, but the more you increase the depth, the more object spawning/despawning occurs. Also, no more black bars on the side of the loading screens with the Depth (+) & (++)
+
+
+
+Langrisser Re: Incarnation TENSEI - 0004000000187F00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00314AD8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00314AD8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00314AD8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00314AD8 40C00000
+D2000000 00000000
+
+
+
+Resident Evil: Revelations - USA 0004000000060200 - TESTED
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00B0FE44 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00B0FE44 41600000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00B0FE44 423851EC
+D3000000 00000000
+0052EFB0 40200000
+0052EFB4 41200000
+D2000000 00000000
+
+[Enhaced 3D]
+D3000000 00000000
+00B0FE44 41900000
+D3000000 00000000
+0052EFB0 41200000
+0052EFB4 42400000
+D2000000 00000000
+*Base code by DSoryu, enhanced depth ver. by Nanashi13Final
+
+
+
+Creeping Terror - 00040000001CB600 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+001D57D8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+001D57D8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+001D57D8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+001D57D8 40A00000
+D2000000 00000000
+
+
+
+
+Etrian Mystery Dungeon - 000400000015B200 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+001848C8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+001848C8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+001848C8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 08000000
+001848C8 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 08000000
+001848C8 42500000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00857344 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00857344 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00857344 41300000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+00857344 423851EC
+D3000000 08000000
+001848C8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00857344 41300000
+D3000000 08000000
+001848C8 41500000
+D2000000 00000000
+
+
+
+The Legend of Zelda: Tri Force Heroes v3.3.0 - 0004000000176F00 - TESTED
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0080358C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0080358C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0080358C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0080358C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0080358C 41000000
+D2000000 00000000
+
+
+
+Pokemon X - 0004000000055D00 - TESTED
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00626808 40700000
+D2000000 00000000
+
+
+
+
+Fossil Fighters Frontier - 000400000012DB00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007FC348 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007FC348 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007FC348 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+007FC348 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+007FC348 41300000
+D2000000 00000000
+
+
+
+
+Skylanders: Trap Team - 0004000000131200 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006B032C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006B032C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006B032C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006B032C 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+006B032C 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+006B032C 40E00000
+D2000000 00000000
+*The "Parallax Barrier with Depth +" and "Depth ++" are the most optimal code. The rest works fine, but the more you increase the depth, the more object spawning/despawning occurs. Also, no more black bars on the side of the loading screens with the Depth (+) & (++)
+
+
+
+
+THE DENPA MEN 2: Beyond the Waves - 00040000000C3300
+[Default 3D]
+D3000000 00000000
+005FDADC 423851EC
+D3000000 08000000
+0045CECC 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005FDADC 42000000
+D3000000 08000000
+0045CECC 41200000
+D2000000 00000000
+
+
+
+THE DENPA MEN 3: The Rise of Digitoll - 000400000011DE00
+[Default 3D]
+D3000000 00000000
+005FA0E0 423851EC
+D3000000 08000000
+0064B010 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005FA0E0 41D00000
+D3000000 08000000
+0064B010 41500000
+D2000000 00000000
+
+
+
+Steel Diver: Sub Wars v4.1 - 00040000000D7D00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006106F8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006106F8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006106F8 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006106F8 41300000
+D2000000 00000000
+
+
+
+Rhythm Thief & the Emperor's Treasure - 0004000000067600 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005008E8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005008E8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005008E8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005008E8 41300000
+D2000000 00000000
+
+
+
+Culdcept Revolt - 00040000001BEC00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0095AB30 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0095AB30 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0095AB30 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0095AB30 42200000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00979D00 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00979D00 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00979D00 41300000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+0095AB30 41200000
+00979D00 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0095AB30 41200000
+00979D00 41500000
+D2000000 00000000
+
+
+
+Hyperlight EX - 000400000F707F00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+004D9B78 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+004D9B78 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 01000000
+004D9B78 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 01000000
+004D9B78 41000000
+D2000000 00000000
+
+
+
+Kokuga - 00040000000EAD00
+[Default 3D]
+D3000000 00000000
+00365720 423851EC
+00365724 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00365720 41600000
+00365724 41900000
+D2000000 00000000
+
+
+
+STEEL EMPIRE - 000400000013CD00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+001BFE48 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+001BFE48 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+001BFE48 41700000
+D2000000 00000000
+
+
+
+Steel Diver - 0004000000032400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00255FE0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00255FE0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00255FE0 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00255FE0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00255FE0 41000000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+001BFE48 473851EC
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+00255FE0 41600000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+00255FE0 41300000
+D2000000 00000000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+
+
+Weapon Shop de Omasse - 0004000000115100 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002A2320 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002A2320 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002A2320 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002A2320 41000000
+D2000000 00000000
+
+
+
+Rusty's Real Deal Basebal - 0004000000106400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005B65C4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005B65C4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005B65C4 41600000
+D2000000 00000000
+*Works good ONLY ON MINIGAMES. Low down the slider on menus and scenes
+
+[Deeper 3D:L+UP / Normal 3D:L+DOWN]
+DD000000 00000240
+D3000000 00000000
+005B65C4 41600000
+D2000000 00000000
+DD000000 00000280
+D3000000 00000000
+005B65C4 423851EC
+D2000000 00000000
+
+
+
+Shin Megami Tensei: Devil Summoner - Soul Hackers - 00040000000C5600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0041C250 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0041C250 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0041C250 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0041C250 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0041C250 42500000
+D2000000 00000000
+
+
+
+Rhythm Heaven Megamix - 000400000018A400 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005B60A8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005B60A8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005B60A8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005B60A8 41000000
+D2000000 00000000
+
+
+
+Dream Trigger 3D  - 0004000000043600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 08000000
+0080B4C8 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 08000000
+0080B4C8 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 08000000
+0080B4C8 41900000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+00721A34 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+00721A34 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+00721A34 41900000
+D2000000 00000000
+
+[Default 3D]
+D3000000 00000000
+0880B4C8 41200000
+00721A34 423851EC
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0880B4C8 41600000
+00721A34 41900000
+D2000000 00000000
+
+
+
+Mario & Luigi: Paper Jam - 0004000000132700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007C6AE8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007C6AE8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007C6AE8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+007C6AE8 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+007C6AE8 40900000
+D2000000 00000000
+
+
+
+Mario & Luigi: Dream Team v1.1 - 00040000000D5A00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00700DA0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00700DA0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00700DA0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00700DA0 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00700DA0 40900000
+D2000000 00000000
+*There's v2 codes for both games of Mario & Luigi, but there's a catch: they work just like the DQVII v1 codes. You need to reload the area to see the change. So, for now, i will not post it unless they are needed.
+
+
+
+Denpaningen no RPG: FREE! - Japan, English Patch v0.2 - 0004000000125D00 
+[Default 3D]
+D3000000 00000000
+006123B0 423851EC
+D3000000 08000000
+0028EF9C 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+006123B0 41A00000
+D3000000 08000000
+0028EF9C 41400000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+006123B0 41900000
+D3000000 08000000
+0028EF9C 41500000
+D2000000 00000000
+
+
+
+Funky Barn 3D - 000400000005A600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00358658 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00358658 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00358658 41600000
+D2000000 00000000
+
+
+
+Super Street Fighter IV: 3D Edition - 0004000000032D00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006FAC54 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006FAC54 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006FAC54 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006FAC54 41300000
+D2000000 00000000
+
+
+
+Etrian Odyssey IV: Legends of the Titan - 00040000000BD300
+[Default 3D]
+D3000000 00000000
+00401F94 423851EC
+D3000000 08000000
+000526E4 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+00401F94 42000000
+D3000000 08000000
+000526E4 41500000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+00401F94 41D00000
+D3000000 08000000
+000526E4 41500000
+D2000000 00000000
+
+[Enhanced 3D ++]
+D3000000 00000000
+00401F94 41900000
+D3000000 08000000
+000526E4 41600000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+00401F94 423851EC
+D3000000 08000000
+000526E4 41200000
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+00401F94 42000000
+D3000000 08000000
+000526E4 41500000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+00401F94 41D00000
+D3000000 08000000
+000526E4 41500000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+**I do not recommend use anything beyond "Enhanced 3D". If you do, you will see the black bars anyware except battle. Also, "Enhanced 3D" ++ its to much, if you want more depth use "Enhanced 3D +" instead.
+
+
+
+Tekken 3D: Prime Edition - 0004000000080300 
+[Default 3D]
+D3000000 00000000
+004D6CD4 423851EC
+D3000000 08000000
+001017A8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+004D6CD4 41F00000
+D3000000 08000000
+001017A8 41300000
+D2000000 00000000
+
+
+
+Fire Emblem: Awakening - 00040000000A0500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 14000000
+00587F58 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 14000000
+00587F58 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 14000000
+00587F58 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 14000000
+00587F58 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 14000000
+00587F58 42200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2(Deeper 3D)]
+D3000000 00000000
+005126D8 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2(Deeper 3D)]
+D3000000 00000000
+005126D8 41300000
+D2000000 00000000
+
+
+
+Fire Emblem Fates: Special Edition - 0004000000179800
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+007668C0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+007668C0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+007668C0 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+007668C0 41300000
+D2000000 00000000
+
+
+
+Etrian Odyssey: Nexus - 00040000001D4E00
+[Default 3D]
+D3000000 00000000
+005D3634 423851EC
+D3000000 08000000
+000F26E8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005D3634 42000000
+D3000000 08000000
+000F26E8 41500000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+005D3634 41C00000
+D3000000 08000000
+000F26E8 41500000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+005D3634 423851EC
+D3000000 08000000
+000F26E8 41200000
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+005D3634 42000000
+D3000000 08000000
+000F26E8 41500000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+005D3634 41C00000
+D3000000 08000000
+000F26E8 41500000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+** Same as with Etrian Odyssey IV.
+
+
+
+Etrian Odyssey V: Beyond the Myth - 00040000001C5100
+[Default 3D]
+D3000000 00000000
+0053F634 423851EC
+D3000000 08000000
+000976E8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+0053F634 42000000
+D3000000 08000000
+000976E8 41500000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+0053F634 41C00000
+D3000000 08000000
+000976E8 41500000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+0053F634 423851EC
+D3000000 08000000
+000976E8 41200000
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+0053F634 42000000
+D3000000 08000000
+000976E8 41500000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+0053F634 41C00000
+D3000000 08000000
+000976E8 41500000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+** Same as with Etrian Odyssey IV & Nexus.
+
+
+
+Sonic Generations - 0004000000062300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 14000000
+00000F48 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 14000000
+00000F48 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 14000000
+00000F48 42000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 14000000
+00000F48 42200000
+D2000000 00000000
+
+[Parallax Barrier without Depth v2 (No 3D)]
+D3000000 00000000
+005AF6CC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth v2 (Normal 3D)]
+D3000000 00000000
+005AF6CC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + v2 (Deeper 3D)]
+D3000000 00000000
+008B9620 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ v2 (Deeper 3D)]
+D3000000 00000000
+005AF6CC 41300000
+D2000000 00000000
+
+
+
+Family Tennis 3D -  000400000008BF00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0041D9A0 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0041D9A0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0041D9A0 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0041D9A0 41000000
+D2000000 00000000
+
+
+
+Harvest Moon 3D: A New Beginning -  00040000000A5900
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00521588 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00521588 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00521588 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00521588 41000000
+D2000000 00000000
+
+
+
+Harvest Moon 3D: The Tale of Two Towns -  0004000000047900
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00E3D558 00000000
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00E3D558 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00E3D558 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00E3D558 41900000
+D2000000 00000000
+
+
+
+Etrian Odyssey Untold: The Millennium Girl - 00040000000EC700 / 000400000010EB00
+[Default 3D]
+D3000000 00000000
+004B6574 423851EC
+D3000000 08000000
+0006BDE8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+004B6574 42000000
+D3000000 08000000
+0006BDE8 41500000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+004B6574 41C00000
+D3000000 08000000
+0006BDE8 41500000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+004B6574 423851EC
+D3000000 08000000
+0006BDE8 41200000
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+004B6574 42000000
+D3000000 08000000
+0006BDE8 41500000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+004B6574 41A00000
+D3000000 08000000
+0006BDE8 41500000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+
+
+Etrian Odyssey 2 Untold: The Fafnir Knight - 000400000015F200
+[Default 3D]
+D3000000 00000000
+005A8634 423851EC
+D3000000 08000000
+000C0BE8 41200000
+D2000000 00000000
+
+[Enhanced 3D]
+D3000000 00000000
+005A8634 42000000
+D3000000 08000000
+000C0BE8 41500000
+D2000000 00000000
+
+[Enhanced 3D +]
+D3000000 00000000
+005A8634 41C00000
+D3000000 08000000
+000C0BE8 41500000
+D2000000 00000000
+
+[D3D:SLCT+LEFT, E3D:SLCT+DOWN, E3D+:SLCT+UP]
+DD000000 00000024
+D3000000 00000000
+005A8634 423851EC
+D3000000 08000000
+000C0BE8 41200000
+D2000000 00000000
+DD000000 00000084
+D3000000 00000000
+005A8634 42000000
+D3000000 08000000
+000C0BE8 41500000
+D2000000 00000000
+DD000000 00000044
+D3000000 00000000
+005A8634 41A00000
+D3000000 08000000
+000C0BE8 41500000
+D2000000 00000000
+*For Default 3D: Press SELECT & DPAD LEFT buttons.
+*For Enhanced 3D: Press SELECT & DPAD DOWN buttons.
+*For Enhanced 3D +: Press SELECT & DPAD UP buttons.
+
+
+
+Sonic: Lost World - 00040000000C8C00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006F35D0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006F35D0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006F35D0 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006F35D0 41300000
+D2000000 00000000
+
+
+
+Cubic Ninja - 0004000000046500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0034FEC8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0034FEC8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0034FEC8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0034FEC8 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0034FEC8 41000000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++++ (Deeper 3D)]
+D3000000 00000000
+0034FEC8 40000000
+D2000000 00000000
+*Keep the slider at minimum on the character selection, otherwise you will see the image split in two.
+
+
+
+Green Lantern: Rise of the Manhunters - 0004000000035300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004B46F0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004B46F0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004B46F0 41C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004B46F0 41900000
+D2000000 00000000
+
+
+
+Monster Hunter XX: Double Cross (Japan, English Patched + Update v5) - 0004000000197100
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00DC049C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00DC049C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00DC049C 41900000
+D2000000 00000000
+
+
+
+Boulder Dash-XL 3D - 00040000000FD400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+001FB558 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+001FB558 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+001FB558 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+001FB558 41600000
+D2000000 00000000
+
+
+
+Centipede: Infestation - 000400000004AD00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00439828 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00439828 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00439828 41300000
+D2000000 00000000
+
+
+
+Steamworld Dig - 00040000000B7C00
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00438FD8 423851EC
+00438FDC 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00438FD8 41900000
+00438FDC 41500000
+D2000000 00000000
+
+
+
+Steamworld Dig 2 - 00040000001B2D00
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0076AE18 423851EC
+0076AE1C 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0076AE18 41900000
+0076AE1C 41500000
+D2000000 00000000
+
+
+
+Steamworld Heist - 000400000012D900
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+008C49E0 423851EC
+008C49E4 41200000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+008C49E0 41F00000
+008C49E4 41500000
+D2000000 00000000
+
+
+
+Alien Chaos 3D - 000400000004CF00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0023246C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Normal 3D)]
+D3000000 00000000
+0023246C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0023246C 41D00000
+D2000000 00000000
+
+
+Mario and Donkey Kong: Minis on the Move - 00040000000C9D00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004CED20 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004CED20 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004CED20 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004CED20 41000000
+D2000000 00000000
+
+
+
+Pokemon Rumble Blast - 0004000000066C00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+007DA0D0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+007DA0D0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+007DA0D0 41300000
+D2000000 00000000
+
+
+
+Chain Blaster - 00040000000DCC00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002BF158 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002BF158 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002BF158 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+002BF158 41600000
+D2000000 00000000
+
+
+
+Super Destronaut 3D - 000400000F70A600
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+004C8E78 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+004C8E78 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 01000000
+004C8E78 41900000
+D2000000 00000000
+
+
+
+Pokemon Rumble World - 0004000000185A00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00695660 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00695660 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00695660 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00695660 41000000
+D2000000 00000000
+
+
+
+Theatrhythm Final Fantasy - 0004000000095100
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00603F98 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00603F98 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00603F98 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00603F98 41600000
+D2000000 00000000
+
+
+
+Theatrhythm Final Fantasy: Curtain Call - 00040000000FD500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00603F98 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00603F98 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00603F98 41B00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00603F98 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00603F98 41600000
+D2000000 00000000
+*The "Depth +" doesn't add much more depth, but if you use the (++) and/or the (+++), the game shows that annoying black bars everywhere except when you'r on the stages.
+
+
+
+Rabbids Rumble - 0004000000055400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00818384 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00818384 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00818384 41300000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00818384 41000000
+D2000000 00000000
+
+
+
+Bravely Second - 000400000017BA00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0075C5D4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0075C5D4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0075C5D4 41D00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0075C5D4 41900000
+D2000000 00000000
+
+
+
+Wind-up Knight 2 - 000400000F702D00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+008F3B0C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+008F3B0C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 01000000
+008F3B0C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 01000000
+008F3B0C 41300000
+D2000000 00000000
+
+
+
+The Amazing Spider-Man 2 - 00040000000F4800
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0081376C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0081376C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0081376C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0081376C 41600000
+D2000000 00000000
+
+
+
+Samurai II: Vengeance v1.2 - 000400000FF5FF00 (Unnoficial chinese port)
+[Parallax Barrier without Depth (No 3D)]
+D3000000 01000000
+00663B78 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 01000000
+00663B78 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 01000000
+00663B78 41300000
+D2000000 00000000
+
+
+
+Picross 3D: Round 2 - 0004000000187D00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002D83E0 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002D83E0 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002D83E0 41300000
+D2000000 00000000
+
+
+
+
+Dopamix - 000400000005DC00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+001C9BAC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+001C9BAC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+001C9BAC 41D00000
+D2000000 00000000
+*Doesn't add much.
+
+
+
+Yumi's Odd Odyssey - 0004000000112D00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002A43BC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002A43BC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002A43BC 41300000
+D2000000 00000000
+
+["Sky Fix"]
+D3000000 00000000
+002A43B8 41600000
+D2000000 00000000
+*I do not reccomend using any of the codes for this game. Increasing the depth mess up the sky, and trying to fix the sky cause glitches on the sides of the upper screen.  
+
+
+
+Art of Balance TOUCH! - 000400000008FF00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0026C7D8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0026C7D8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0026C7D8 41900000
+D2000000 00000000
+
+
+
+Duck Dynasty - 000400000012CE00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002DDCD4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002DDCD4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002DDCD4 41900000
+D2000000 00000000
+
+
+
+The Angry Video Game Nerd Adventures - 000400000017FE00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00408030 7299999A
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00408030 4299999A
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00408030 41B00000
+D2000000 00000000
+*Doesn't add much. 
+
+
+
+Hero Bank - 0004000000101300
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00488830 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00488830 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00488830 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00488830 41000000
+D2000000 00000000
+
+
+
+Puzzle & Dragons Z: P&D Super Mario Bros. Edition v2.0 - 0004000000137700 
+[D3D:L+R,L+DOWN, E3D:L+UP]
+DD000000 00000240
+D3000000 00000000
+0039F8B8 423851EC
+D2000000 00000000
+DD000000 00000280
+D3000000 00000000
+0039F8B8 41300000
+D2000000 00000000
+*For Default 3D: Press L & DPAD DOWN buttons.
+*For Enhanced 3D: Press L & DPAD UP buttons
+
+
+
+Deer Drive Legends - 0004000000061F00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+002A9CCC 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+002A9CCC 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+002A9CCC 42000000
+D2000000 00000000
+
+
+
+Combat of Giants - Dinosaurs 3D - 0004000000035100
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005CC4F4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005CC4F4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005CC4F4 41C00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005CC4F4 41900000
+D2000000 00000000
+
+
+
+Skater Cat - 00040000000ECB00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00215874 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00215874 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00215874 41300000
+D2000000 00000000
+
+
+
+Tokyo Crash Mobs - 00040000000BCB00 
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00406584 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00406584 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00406584 41900000
+D2000000 00000000
+
+
+
+Professor Layton vs. Phoenix Wright: Ace Attorney - 0004000000100700
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00175914 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00175914 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00175914 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00175914 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00175914 41300000
+D2000000 00000000
+*Annoying black bars on puzzles. 
+
+
+
+Professor Layton and the Azran Legacy - 00040000000F2F00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+001BB154 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+001BB154 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+001BB154 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+001BB154 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+001BB154 41300000
+D2000000 00000000
+*In my opinion, the "Depth +" is the best one if you want to play the whole game with the 3D on at all times.
+
+
+
+Professor Layton and the Miracle Mask - 00040000000A8500
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0016A418 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0016A418 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0016A418 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0016A418 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0016A418 41300000
+D2000000 00000000
+*In my opinion, the "Depth +" is the best one if you want to play the whole game with the 3D on at all times.
+
+
+
+Monster Hunter 3 Ultimate - 00040000000AE400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00D92CC4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00D92CC4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00D92CC4 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+00D92CC4 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+00D92CC4 41300000
+D2000000 00000000
+
+
+
+Phoenix Wright Ace Attorney: Spirit of Justice 000400000018F400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+006C5CD8 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+006C5CD8 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+006C5CD8 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+006C5CD8 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+006C5CD8 41300000
+D2000000 00000000
+
+
+
+Phoenix Wright: Ace Attorney - Dual Destinies - 00040000000F1400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+005CAB1C 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+005CAB1C 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+005CAB1C 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+005CAB1C 41600000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+005CAB1C 41300000
+D2000000 00000000
+
+
+
+Doctor Lautrec and the Forgotten Knights - 0004000000036800
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0041D454 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0041D454 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0041D454 41900000
+D2000000 00000000
+
+
+
+Fun! Fun! Minigolf TOUCH! - 0004000000086E00
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+0026E010 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+0026E010 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+0026E010 41B00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+0026E010 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+0026E010 41300000
+D2000000 00000000
+
+
+Shantae and the Pirate's Curse - 00040000000C2900 (Digital version, 1.1 Update)
+[WIP- Experimental Enhanced 3D X+UP/ X+DOWN]
+DD000000 00000440
+D3000000 00000000
+0010AB50 3F800000
+0010AB54 41D00000
+0010AB58 42CF0000
+0010AB5C 41360B69
+0010AB60 C0C00000
+D2000000 00000000
+DD000000 00000480
+D3000000 00000000
+0010AB50 3F800000
+0010AB54 41200000
+0010AB58 42C80000
+0010AB5C 41360B64
+0010AB60 BF800000
+D2000000 00000000
+{Work in progress. Gameplay only, it mess up the game scenes and chr. portraits. Also, seems to move the background a little to the right.}
+
+2.20 Update (Latest update on ehsop or ¨other shops¨)
+[WIP- Experimental Enhanced 3D X+UP/ X+DOWN]
+DD000000 00000440
+D3000000 00000000
+0010AA38 3F800000
+0010AA3C 41D00000
+0010AA40 42CF0000
+0010AA44 41360B69
+0010AA48 C0C00000
+D2000000 00000000
+DD000000 00000480
+D3000000 00000000
+0010AA38 3F800000
+0010AA3C 41200000
+0010AA40 42C80000
+0010AA44 41360B64
+0010AA48 BF800000
+D2000000 00000000
+
+
+
+Mighty Switch Force! - 0004000000066300
+[WIP- Experimental Enhanced 3D X+UP/ X+DOWN]
+DD000000 00000440
+D3000000 00000000
+00115AD0 3F800000
+00115AD4 41500000
+00115AD8 4FC80000
+00115ADC 48360B64
+00115AE0 00000000
+00115AE4 C0C00000
+D2000000 00000000
+DD000000 00000480
+D3000000 00000000
+00115AD0 3F800000
+00115AD4 41200000
+00115AD8 42C80000
+00115ADC 41360B64
+00115AE0 00000000
+00115AE4 BF800000
+D2000000 00000000
+{Work in progress. Graphical issues, like a black bar on the left corner at the begining of the lvl. Also, seems to move the background a little to the right.}
+
+
+
+GUNSLUGS - 000400000019B400
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+00441988 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+00441988 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+00441988 41F2FFFF
+D2000000 00000000
+
+
+
+GUNSLUGS 2 - 0004000000180200
+[Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+003838C4 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+003838C4 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+003838C4 41C00000
+D2000000 00000000
+
+
+
+Senran Kagura Burst - 00040000000ED100
+3D Permanently Activated]
+D3000000 00000000
+00438004 01010000
+004D5A44 00000702
+D2000000 00000000
+
+[3D Permanently Deactivated]
+D3000000 00000000
+00438004 00000000
+004D5A44 00000700
+D2000000 00000000
+
+* This its not a 3D enhanced depth code, its more like a 3D enabler code. There's some games, like Aliance Alive, Pocket Card Jockey 3D or Senran Kagura Burst that partially use 3D, but for some reason, the 3D was scrapped from some parts / sections of the game. In this case, as in Aliace Alive, the problem was the frame drop. Still, i think its pretty cool to see it on 3D. For better results, use only on the New 3DS/2DS models, with L2 cache + clock rate 804 MHz. Without the code, the game only use the 3D effect on videos, text dialogue, transformations and the Dressing Room.
+
+Parallax Barrier without Depth (No 3D)]
+D3000000 00000000
+004D7F80 473851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth (Normal 3D)]
+D3000000 00000000
+004D7F80 423851EC
+D2000000 00000000
+
+[Parallax Barrier with Depth + (Deeper 3D)]
+D3000000 00000000
+004D7F80 41A00000
+D2000000 00000000
+
+[Parallax Barrier with Depth ++ (Deeper 3D)]
+D3000000 00000000
+004D7F80 41900000
+D2000000 00000000
+
+[Parallax Barrier with Depth +++ (Deeper 3D)]
+D3000000 00000000
+004D7F80 41600000
+D2000000 00000000
+
+*You can use any of these codes in adition to the "3D Permanently Activated" code.
+
+
+
